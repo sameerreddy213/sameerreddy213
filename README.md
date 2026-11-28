@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Tamalampudi Sameer Reddy 👋</h1>
 
 <p align="center">
-  <strong>Applied AI & Full-Stack Developer</strong><br>
-  LLM Evaluation · AI Coding Agents · Production Web & Mobile Systems
+  <strong>Applied AI Engineer · AI Evaluation Engineer</strong><br>
+  Coding Agents · Terminal-Bench-style Tasks · MCP · Python, TypeScript
 </p>
 
 <p align="center">
@@ -20,69 +20,77 @@
 
 ## 👨‍💻 About Me
 
-- 🚀 Full-Stack Developer Intern at **Anytime Diesel**, building production web, PWA, Android, and iOS applications.
-- 🤖 Previously worked on **LLM and AI coding-agent evaluation**, including benchmark tasks, deterministic testing, Docker environments, and model failure analysis.
-- 🔬 Former **INSA Summer Research Fellow at IIT Ropar**, working on REST APIs, recommendation-system evaluation, and frontend performance.
+- 🚀 **Applied AI Engineer at Anytime Diesel** (full-time since Oct 2026, after a 3-month internship), shipping **6 production apps** through agentic AI development with Claude Code and Cursor.
+- 📈 **275 merged PRs** and **1,200+ AI co-authored commits** since Jul 2026, each gated by CI test suites.
+- 🔌 Built an **MCP server for AI agents**, server-side **face recognition**, **OpenID Connect SSO** and **vehicle telematics**.
+- 🤖 **Freelance AI Evaluation Engineer** with Caudal AI Labs on LLM coding-agent benchmarks: Terminal-Bench-style tasks, reproducible Docker environments, oracle solutions and deterministic pytest verifiers.
+- 🔬 Former **INSA Summer Research Fellow at IIT Ropar** (LearnFlow, adaptive learning recommender).
 - 🎓 B.Tech in Computer Science and Engineering from **IIIT Manipur** (2022–2026).
-- 🧠 Strong foundation in Data Structures, Algorithms, OOP, REST APIs, SQL/NoSQL databases, Git, and CI/CD.
-- 🌱 Interested in Applied AI, AI-enabled product engineering, full-stack development, and developer tools.
 
 ## 🎯 What I Work On
 
 | Area | Technologies and Focus |
 | :--- | :--- |
-| **Applied AI & Evaluation** | LLM evaluation, AI coding agents, benchmark design, oracle solutions, failure analysis, and reproducible testing |
-| **Product Engineering** | React, TypeScript, Node.js, Express, REST APIs, MySQL, MongoDB, Prisma, and responsive interfaces |
-| **Quality & Delivery** | Pytest, shell testing, Playwright, Docker, GitHub Actions, CI/CD, AWS, Azure, and Linux |
+| **AI Evaluation** | LLM and coding-agent evaluation, Terminal-Bench-style task authoring, Docker environments, oracle solutions, deterministic pytest verifiers, rubric grading, failure-mode analysis |
+| **Applied AI & Agents** | Claude Code, Cursor, agentic workflows, MCP server authoring, tool calling, prompt and context engineering, LLM APIs, TensorFlow.js, computer vision |
+| **Product Engineering** | TypeScript, React, Node.js, Express, Fastify, FastAPI, OIDC/OAuth 2.0, JWT, RBAC, MySQL, Prisma, Capacitor (Android/iOS) |
+| **Quality & Delivery** | Pytest, Vitest, Playwright, parity testing, GitHub Actions, Docker, PM2, Caddy, systemd, AWS Lightsail, Azure |
 
 ## 💼 Experience
 
+### Applied AI Engineer (Full-time) · Anytime Diesel
+
+**06 Oct 2026 – Present** · Hyderabad, India  
+Fleet Portal, Telematics API, Central SSO, Workforce HRMS, Railway Diesel
+
+- Drive an AI-agent development workflow (spec, plan, test-first build with Claude Code and Cursor): **275 merged PRs** and **1,200+ AI co-authored commits** across 6 production apps.
+- Built an **MCP (Model Context Protocol) server** that exposes 16 Work Planner tools to AI agents over JSON-RPC, with scoped, audited access tokens.
+- Re-platformed the **Fleet portal** from Python/Flask to TypeScript (Fastify, React 19, MapLibre, ECharts); verified with 179 tests and 180 parity checks against real production data, then shipped 138 merged PRs in 5 weeks.
+- Developed a **TCP telematics ingest service** for Teltonika FMC650 trackers (Codec 8/8E GPS, CAN bus, fuel sensor, OBD-II) and a read-only partner data API with least-privilege MySQL access.
+- Implemented **fuel analytics** (calibrated tank levels, refill and fuel-drop detection, truck health score) and delivery routing with Google OR-Tools plus self-hosted OSRM map matching.
+- Designed **OpenID Connect single sign-on** for 4 internal apps (code + PKCE, back-channel logout) with TOTP and email-OTP two-factor sign-in and a central role-based access engine.
+- Delivered a **diesel-tracking dashboard for South Central Railway** in 2 weeks (46 PRs): SHA-256 duplicate-receipt rejection, meter-mismatch flags, full audit log and 17 months of history parsed from WhatsApp exports.
+
+### AI Evaluation Engineer (Freelance) · Caudal AI Labs
+
+**Remote** · LLM coding-agent benchmarks
+
+- Authored and reviewed Terminal-Bench-style tasks for LLM and coding-agent evaluation covering implementation, debugging, build systems, CLI tools and dependency management.
+- Built Dockerized task environments, oracle (reference) solutions and deterministic `pytest` and shell verifiers that pass only on a correct solution.
+- Reviewed AI-generated solutions for correctness, completeness, instruction following, regressions and edge cases.
+- Diagnosed spec-to-test mismatches, flaky tests, Docker build failures and invalid oracle behaviour; documented failure modes and task-quality fixes.
+
 ### Full-Stack Developer Intern · Anytime Diesel
 
-**06 July 2026 – Present**
+**06 Jul 2026 – 05 Oct 2026** · Hyderabad, India
 
-- Building **Anytime Diesel Workforce**, a production HRMS available across web, PWA, Android, and iOS.
-- Working with React, TypeScript, Node.js, Express, Prisma, and MySQL.
-- Delivered role-based access control, GPS and face-enabled attendance, leave management, asset management, expense workflows, notifications, and audit trails.
-- Built an **Inside Sales Dashboard** for OMS claims, targets, approvals, customer ownership, and reporting.
-- Implemented JWT authentication and Dockerized deployment.
-- Reduced avoidable OMS API traffic using persistent synchronization, local-first reads, targeted refreshes, freshness windows, and background cooldowns.
+- Built the company **Workforce HRMS** for web, PWA, Android and iOS (React, TypeScript, Express, Prisma, MySQL, Capacitor): attendance, leave, assets, expenses, hiring to exit and a Jira-style planner; **4,700+ passing tests** in CI.
+- Engineered **server-side face attendance** with liveness and anti-spoof scoring (TensorFlow.js in a worker-thread pool, removing a measured 5.3 s main-thread stall), GPS geofencing and an offline Android punch queue.
+- Built the **Inside Sales dashboard** (OMS order claims, litre targets, disputes, month close; JWT, Docker) and cut avoidable OMS API calls with persisted sync, local-first reads, freshness windows and cooldowns.
+- Ran CI/CD and hosting: GitHub Actions quality gates, UAT auto-deploy, Docker, PM2, Caddy TLS and systemd on AWS Lightsail, with nightly MySQL backups.
 
-### Previous AI Systems Evaluation & Benchmark Development
+### SDE Intern, INSA Summer Research Fellow · IIT Ropar
 
-- Created and reviewed hard coding tasks for evaluating LLMs and AI coding agents.
-- Designed realistic implementation, debugging, build, CLI, and dependency-management workflows.
-- Built Docker-based task environments, reference solutions, and deterministic `pytest` and shell verification suites.
-- Reviewed AI-generated solutions for correctness, completeness, instruction following, regressions, and edge-case handling.
-- Identified specification-test mismatches, weak coverage, nondeterministic tests, Docker failures, and invalid oracle behaviour.
-- Documented model failure modes, reviewer feedback, and task-quality improvements.
+**19 May 2025 – 13 Jul 2025** · Punjab, India  
+**Project:** LearnFlow (adaptive learning recommender) · **Mentor:** Dr. Sudarshan Iyengar
 
-### INSA Summer Research Fellow · IIT Ropar
-
-**19 May 2025 – 13 July 2025**
-
-**Project:** LearnFlow  
-**Mentor:** Dr. Sudarshan Iyengar, Associate Professor, CSE
-
-- Designed REST API integrations between a React frontend and MongoDB backend.
-- Reduced average API response time by approximately 20% through targeted query optimisation.
-- Co-built a Python synthetic-learner simulator using Pandas and NumPy to evaluate recommendation-engine accuracy.
-- Improved model precision by approximately 18%.
-- Re-architected the React and Bootstrap frontend using reusable components and responsive layouts.
-- Improved usability and reduced page-load time.
+- Co-built a Python synthetic-learner simulator (Pandas, NumPy) to evaluate recommendation-engine accuracy, improving model precision by 18%.
+- Designed React and MongoDB REST API integrations and optimized queries, reducing average API response time by 20%.
 
 ## 🚀 Featured Projects
 
-### CampusGate
+### Claude Code Remote · Telegram Controller for AI Coding Agents
 
-A role-based campus entry and visitor-management platform built using the MERN stack.
+**TypeScript, Node.js, Telegram Bot API, Vitest, systemd** · Nov 2026
 
-**Key features:**
+- A phone controller for Claude Code agent sessions: start, open and search sessions, stream live replies, send files and photos, and approve risky tool calls (git push, deploy, network) with human-in-the-loop checks.
 
-- Secure authentication and role-based access
-- Visitor approval workflows
-- QR-based entry verification
-- Responsive administrative dashboards
+### CampusGate · Smart Gate Pass Management System
+
+**React, Node.js, Express, MongoDB, Azure, GitHub Actions** · Feb 2026
+
+- JWT and role-based workflows with real-time QR verification for **500+ students across 3 hostels**, cutting gate-pass processing time by **80%**.
+- Deployed to Azure App Service through GitHub Actions with test gates.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=microsoftazure&logoColor=white)](https://campus-gate-app.azurewebsites.net)
 [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sameerreddy213/campus-gate)
@@ -95,45 +103,57 @@ An automated content pipeline that collects horoscope data, generates daily vide
 
 ## 🛠️ Tech Stack
 
+### AI & Agents
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP_Servers-6D28D9?style=flat-square)
+![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-7C3AED?style=flat-square)
+![Terminal-Bench Tasks](https://img.shields.io/badge/Terminal--Bench_Tasks-4F46E5?style=flat-square)
+![TensorFlow.js](https://img.shields.io/badge/TensorFlow.js-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+
 ### Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 
-### Frontend & Mobile
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-### Backend & Databases
+### Backend & Frontend
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white)
+![OpenID Connect](https://img.shields.io/badge/OpenID_Connect-F78C40?style=flat-square&logo=openid&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
-### AI Evaluation, Testing & DevOps
+### Data & Cloud
 
-![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-6D28D9?style=flat-square)
-![AI Coding Agents](https://img.shields.io/badge/AI_Coding_Agents-7C3AED?style=flat-square)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS_Lightsail-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+
+### Testing & CI/CD
+
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ## 🏆 Certifications
@@ -141,10 +161,9 @@ An automated content pipeline that collects horoscope data, generates daily vide
 - [MongoDB Associate Developer](https://www.credly.com/badges/a33617a2-8315-4add-a3e6-0ef147033d42/linked_in?t=ta7aqf) — MongoDB University
 - [Data Analytics with Python](https://www.sameerreddy.tech/Data%20Analytics%20with%20Python.pdf) — NPTEL, IIT Roorkee
 
-
 ## 🤝 Let's Connect
 
-I'm open to opportunities in **Applied AI, LLM Evaluation, AI Agent Engineering, Full-Stack Development, and Software Engineering**.
+I'm open to opportunities in **Applied AI Engineering, AI Evaluation, LLM and Coding-Agent Benchmarks, and AI Agent Engineering**.
 
 <p align="center">
   <a href="https://sameerreddy.tech">Portfolio</a> ·
