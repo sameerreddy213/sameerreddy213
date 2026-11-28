@@ -20,7 +20,7 @@
 
 ## 👨‍💻 About Me
 
-- 🚀 **Applied AI Engineer at Anytime Diesel** (full-time since Oct 2026, after a 3-month internship), shipping **6 production apps** through agentic AI development with Claude Code and Cursor.
+- 🚀 **Applied AI Engineer at Anytime Diesel** (full-time since Oct 2026, after a 3-month internship), shipping **6 production apps** through agentic AI development.
 - 📈 **275 merged PRs** and **1,200+ AI co-authored commits** since Jul 2026, each gated by CI test suites.
 - 🔌 Built an **MCP server for AI agents**, server-side **face recognition**, **OpenID Connect SSO** and **vehicle telematics**.
 - 🤖 **Freelance AI Evaluation Engineer** with Caudal AI Labs on LLM coding-agent benchmarks: Terminal-Bench-style tasks, reproducible Docker environments, oracle solutions and deterministic pytest verifiers.
@@ -43,7 +43,7 @@
 **06 Oct 2026 – Present** · Hyderabad, India  
 Fleet Portal, Telematics API, Central SSO, Workforce HRMS, Railway Diesel
 
-- Drive an AI-agent development workflow (spec, plan, test-first build with Claude Code and Cursor): **275 merged PRs** and **1,200+ AI co-authored commits** across 6 production apps.
+- Drive an AI-agent development workflow: **275 merged PRs** and **1,200+ AI co-authored commits** across 6 production apps.
 - Built an **MCP (Model Context Protocol) server** that exposes 16 Work Planner tools to AI agents over JSON-RPC, with scoped, audited access tokens.
 - Re-platformed the **Fleet portal** from Python/Flask to TypeScript (Fastify, React 19, MapLibre, ECharts); verified with 179 tests and 180 parity checks against real production data, then shipped 138 merged PRs in 5 weeks.
 - Developed a **TCP telematics ingest service** for Teltonika FMC650 trackers (Codec 8/8E GPS, CAN bus, fuel sensor, OBD-II) and a read-only partner data API with least-privilege MySQL access.
